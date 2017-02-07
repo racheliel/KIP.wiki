@@ -10,7 +10,9 @@ ________________________________________________________________________________
 ______________________________________________________________________________________________________________________
 ### February
 • 03-05.02 - after the requirement of Reuven - Project Manager - Transfer the calendar to github project (so far written in Trello)
+
 • 06.02 - External website design.
+
 • 07.02 – learning about access web sites (according to the new law) and learning JavaScript to make the site accessible.
 
 ______________________________________________________________________________________________________________________
