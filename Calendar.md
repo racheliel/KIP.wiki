@@ -33,6 +33,7 @@ ________________________________________________________________________________
 ### December
 • 04-25.12 - prototype: I started to build the pages of the web application and create the user interface.
 Pretended functionality - user login, adding the customer calls, tasks, employee attendance, sending for technicians a customer request, search requests from customers and employee attendance, ability to add users and new customers - saving and editing data in a database.
+
 • Every week I had a conversation (by phone or meeting) with Yochai - industrial advisor to check the project's progress
 ______________________________________________________________________________________________________________________
 ### November
