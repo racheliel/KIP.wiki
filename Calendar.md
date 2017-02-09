@@ -14,7 +14,8 @@ ________________________________________________________________________________
 • 06.02 - External website design.
 
 • 07.02 – learning about access web sites (according to the new law) and learning JavaScript to make the site accessible.
-
+• 08:02 to 10:02 - the realization of Web accessibility and arrangement - internal system menu.
+Repair prototype video.
 ______________________________________________________________________________________________________________________
 ### January
 • 01-05.01 - thinking and planning software testing I have to do.
