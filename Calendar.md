@@ -4,9 +4,13 @@ ________________________________________________________________________________
 ### May
 ______________________________________________________________________________________________________________________
 ### April
-
+•
 ______________________________________________________________________________________________________________________
 ### March
+• I built the project - the details can be seen in the software documentation
+Https://bitbucket.org/kipproject/
+• 27.3 - meeting with the academic supervisor Roger, We talked about building step
+  And the current situation and the continuation of the project
 ______________________________________________________________________________________________________________________
 ### February
 • 03-05.02 - after the requirement of Reuven - Project Manager - Transfer the calendar to github project (so far written in Trello)
@@ -14,8 +18,11 @@ ________________________________________________________________________________
 • 06.02 - External website design.
 
 • 07.02 – learning about access web sites (according to the new law) and learning JavaScript to make the site accessible.
-• 08:02 to 10:02 - the realization of Web accessibility and arrangement - internal system menu.
+• 08.02 to 10.02 - the realization of Web accessibility and arrangement - internal system menu.
 Repair prototype video.
+• 14.02 - 21.02 - Functionality for checking backups
+• 22.02 - 02.03 - I learned about algorithms to connect to an e-mail server and display them in software
+And I realized it
 ______________________________________________________________________________________________________________________
 ### January
 • 01-05.01 - thinking and planning software testing I have to do.
@@ -26,7 +33,7 @@ ________________________________________________________________________________
 
 • 10-12.01 - planning and shooting a video display prototype phase project.
 
-• 15.01 - Meeting with mentor industrial Iohai- prototype video presentation, we passed on the project I've done up to this point and on the form of the prototype.
+• 15.01 - Meeting with mentor industrial Yochai- prototype video presentation, we passed on the project I've done up to this point and on the form of the prototype.
 Yohai added requirements and repairs.
 
 ______________________________________________________________________________________________________________________
