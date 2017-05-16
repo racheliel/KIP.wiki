@@ -2,13 +2,17 @@ ________________________________________________________________________________
 ### June
 ______________________________________________________________________________________________________________________
 ### May
+• 1.5-7.5 - Software design
+• 9.5 - The project went live and could be used
+
 ______________________________________________________________________________________________________________________
 ### April
-•
+•4.4-30.4 -  software testing + bug fixing
 ______________________________________________________________________________________________________________________
 ### March
 • I built the project - the details can be seen in the software documentation
 Https://bitbucket.org/kipproject/
+
 • 27.3 - meeting with the academic supervisor Roger, We talked about building step
   And the current situation and the continuation of the project
 ______________________________________________________________________________________________________________________
