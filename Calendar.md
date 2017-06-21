@@ -1,9 +1,13 @@
 ______________________________________________________________________________________________________________________
 ### June
 • 6.6 - A meeting with Roger on the project delivery stage
+
 • 7.6 - Divide the project into two separate interfaces
+
 • 8.6-12.6 - Add functionality to bank hours tracking and Calculate processing times from customers to technicians
+
 • 13.6-19.6 - Continue designing software
+
 • 21.6 - project delivery stage
 ______________________________________________________________________________________________________________________
 ### May
